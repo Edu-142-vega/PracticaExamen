@@ -48,6 +48,6 @@ class Rental(models.Model):
 
     class Meta:
         db_table = 'rentals'
-
+ 
     def __str__(self):
         return f"Rental {self.id} - {self.vehicle.plate} ({self.status})"
